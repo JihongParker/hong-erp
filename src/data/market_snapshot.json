@@ -1,12 +1,12 @@
 {
   "wti": {
-    "value": 86.72,
-    "date": "2026-12-01"
+    "value": 84.21,
+    "date": "2026-12-08"
   },
   "usdkrw": {
-    "value": 1343.12,
-    "date": "2026-11-23"
+    "value": 1317.46,
+    "date": "2026-12-04"
   },
-  "fetchedAt": "2026-12-08T18:56:20.550Z",
+  "fetchedAt": "2026-12-09T21:31:42.046Z",
   "source": "FRED (Federal Reserve Bank of St. Louis)"
 }
